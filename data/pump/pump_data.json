@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-11-30 02:54 UTC",
+ "scanned_at": "2026-11-30 13:20 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -10,13 +10,194 @@
  "by_chain": {
   "sol": {
    "chain": "sol",
-   "new_coins": [],
+   "new_coins": [
+    {
+     "name": "Sumi",
+     "symbol": "SUMI",
+     "address": "A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump",
+     "price": 3.96259e-05,
+     "mcap": "$38.1K",
+     "mcap_raw": 38068.2,
+     "vol24h": "$139.8K",
+     "vol24h_raw": 139766,
+     "liquidity": "$11.7K",
+     "swaps_24h": 2191,
+     "holders": 354,
+     "smart_degen": 8,
+     "renowned": 0,
+     "progress": 0,
+     "launchpad": "pump",
+     "logo": "https://gmgn.ai/external-res/5f43aad68b5ed2f97824f5864cf1df67_v2.webp",
+     "age_min": 8,
+     "social": {
+      "twitter": "https://x.com/sumisolana",
+      "website": "https://sumisolana.com",
+      "telegram": ""
+     },
+     "risk": [],
+     "score12": {
+      "score": 4,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "B",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 0
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 1
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1796044801
+    }
+   ],
    "signals": [],
    "stats": {
-    "new_filtered": 0,
+    "new_filtered": 1,
     "signal_total": 0
    },
    "retention": [
+    {
+     "name": "Sumi",
+     "symbol": "SUMI",
+     "address": "A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump",
+     "price": 3.96259e-05,
+     "mcap": "$38.1K",
+     "mcap_raw": 38068.2,
+     "vol24h": "$139.8K",
+     "vol24h_raw": 139766,
+     "liquidity": "$11.7K",
+     "swaps_24h": 2191,
+     "holders": 354,
+     "smart_degen": 8,
+     "renowned": 0,
+     "progress": 0,
+     "launchpad": "pump",
+     "logo": "https://gmgn.ai/external-res/5f43aad68b5ed2f97824f5864cf1df67_v2.webp",
+     "age_min": 8,
+     "social": {
+      "twitter": "https://x.com/sumisolana",
+      "website": "https://sumisolana.com",
+      "telegram": ""
+     },
+     "risk": [],
+     "score12": {
+      "score": 4,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "B",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 0
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 1
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1796044801
+    },
     {
      "name": "Rise",
      "symbol": "RISE",
@@ -286,96 +467,6 @@
      },
      "latest": false,
      "last_seen": 1795987284
-    },
-    {
-     "name": "KarenBench",
-     "symbol": "KarenBench",
-     "address": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
-     "price": 0.0051448,
-     "mcap": "$5.1M",
-     "mcap_raw": 5128370,
-     "vol24h": "$92.0K",
-     "vol24h_raw": 91980.8,
-     "liquidity": "$170.5K",
-     "swaps_24h": 1868,
-     "holders": 8096,
-     "smart_degen": 4,
-     "renowned": 0,
-     "progress": 0,
-     "launchpad": "pump",
-     "logo": "https://gmgn.ai/external-res/fd1707e946e08c83bebeff41eb6b6a5e_v2.webp",
-     "age_min": 875,
-     "social": {
-      "twitter": "https://x.com/KarenBenchMeme",
-      "website": "https://karenbench.art",
-      "telegram": ""
-     },
-     "risk": [],
-     "score12": {
-      "score": 5,
-      "auto_total": 6,
-      "unknown": [
-       "流动性锁定",
-       "开发者无弃币史",
-       "社交>1周",
-       "粉丝真实",
-       "持有者24h增",
-       "一句话故事"
-      ],
-      "grade": "B",
-      "detail": [
-       {
-        "k": "池子>$3万",
-        "v": 1
-       },
-       {
-        "k": "铸币权限关闭",
-        "v": 1
-       },
-       {
-        "k": "冻结权限关闭",
-        "v": 1
-       },
-       {
-        "k": "前10持有<20%",
-        "v": 0
-       },
-       {
-        "k": "钱包分布干净",
-        "v": 1
-       },
-       {
-        "k": "量≥流动性一半",
-        "v": 1
-       },
-       {
-        "k": "流动性锁定",
-        "v": null
-       },
-       {
-        "k": "开发者无弃币史",
-        "v": null
-       },
-       {
-        "k": "社交>1周",
-        "v": null
-       },
-       {
-        "k": "粉丝真实",
-        "v": null
-       },
-       {
-        "k": "持有者24h增",
-        "v": null
-       },
-       {
-        "k": "一句话故事",
-        "v": null
-       }
-      ]
-     },
-     "latest": false,
-     "last_seen": 1795957955
     }
    ]
   },
@@ -421,14 +512,16 @@
   }
  },
  "stats": {
-  "new_filtered": 0,
+  "new_filtered": 1,
   "signal_total": 0,
   "retention_total": 4,
   "filter_breakdown": {
-   "市值过低(<1万)": 58,
-   "缺官网或推特 (无官网)": 1,
-   "bundler集中": 1,
-   "缺官网或推特 (无官网) (无推特)": 1
+   "市值过低(<1万)": 59,
+   "信号源:缺官网或推特 (无推特)": 7,
+   "信号源:缺官网或推特 (无官网) (无推特)": 5,
+   "bundler集中": 3,
+   "缺官网或推特 (无官网) (无推特)": 2,
+   "缺官网或推特 (无官网)": 2
   }
  }
 }
