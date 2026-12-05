@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-05 01:42 UTC",
+ "scanned_at": "2026-12-05 09:50 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -10,33 +10,37 @@
  "by_chain": {
   "sol": {
    "chain": "sol",
-   "new_coins": [
+   "new_coins": [],
+   "signals": [
     {
-     "name": "Quantum Jesus",
-     "symbol": "QESUS",
-     "address": "bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump",
-     "price": 0.000109794,
-     "mcap": "$109.3K",
-     "mcap_raw": 109270,
-     "vol24h": "$56.0K",
-     "vol24h_raw": 55990.3,
-     "liquidity": "$25.5K",
-     "swaps_24h": 1767,
-     "holders": 1654,
-     "smart_degen": 2,
-     "renowned": 0,
-     "progress": 0,
+     "symbol": "Suzy",
+     "name": "",
+     "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+     "logo": "",
      "launchpad": "pump",
-     "logo": "https://gmgn.ai/external-res/2e82d2dd3b692c353e2b36e30e71a720_v2.webp",
-     "age_min": 8,
+     "src": "聪明钱聚合",
+     "wallets": 3,
+     "buy_total_raw": 1049.9127243201801,
+     "mc_raw": 0.0,
+     "trigger_mc": 0.0,
+     "ath": 0.0,
+     "ts": 1796464205,
+     "age_min": null,
+     "passed": false,
      "social": {
-      "twitter": "https://x.com/QesusCoin",
-      "website": "https://quantumjesus.site",
-      "telegram": "https://t.me/QesusCoin"
+      "twitter": "",
+      "website": ""
      },
-     "risk": [],
+     "liquidity": 0.0,
+     "vol": 0.0,
+     "triggers": [
+      "🐋聪明钱×3 cluster"
+     ],
+     "score": 3,
+     "mc": "$0",
+     "buy_total": "$1.0K",
      "score12": {
-      "score": 4,
+      "score": 2,
       "auto_total": 6,
       "unknown": [
        "流动性锁定",
@@ -46,7 +50,7 @@
        "持有者24h增",
        "一句话故事"
       ],
-      "grade": "B",
+      "grade": "C",
       "detail": [
        {
         "k": "池子>$3万",
@@ -54,15 +58,15 @@
        },
        {
         "k": "铸币权限关闭",
-        "v": 1
+        "v": 0
        },
        {
         "k": "冻结权限关闭",
-        "v": 1
+        "v": 0
        },
        {
         "k": "前10持有<20%",
-        "v": 0
+        "v": 1
        },
        {
         "k": "钱包分布干净",
@@ -70,7 +74,7 @@
        },
        {
         "k": "量≥流动性一半",
-        "v": 1
+        "v": 0
        },
        {
         "k": "流动性锁定",
@@ -97,15 +101,104 @@
         "v": null
        }
       ]
+     }
+    },
+    {
+     "symbol": "LIANG",
+     "name": "Justice for Liang Jie Cai",
+     "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+     "logo": "https://gmgn.ai/external-res/390a6d70ee6f2e0166d225cd2085b1a0_v2.webp",
+     "launchpad": "pump",
+     "src": "聪明钱",
+     "wallets": 0,
+     "buy_total_raw": 0.0,
+     "mc_raw": 42140.2044241255,
+     "trigger_mc": 18714.351573846558,
+     "ath": 89153.80269789713,
+     "ts": 1796436026,
+     "age_min": 3524,
+     "passed": false,
+     "social": {
+      "twitter": "i/communities/1945035271462117665",
+      "website": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
      },
-     "latest": true,
-     "last_seen": 1796434952
+     "liquidity": 6950.4918844689,
+     "vol": 0.0,
+     "triggers": [
+      "🐋聪明钱买入",
+      "💰市值<500万"
+     ],
+     "score": 3,
+     "mc": "$42.1K",
+     "buy_total": "$0",
+     "score12": {
+      "score": 2,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "C",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 0
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 0
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 1
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 0
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     }
     }
    ],
-   "signals": [],
    "stats": {
-    "new_filtered": 1,
-    "signal_total": 0
+    "new_filtered": 0,
+    "signal_total": 2
    },
    "retention": [
     {
@@ -195,7 +288,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1796434952
     },
     {
@@ -422,17 +515,16 @@
   }
  },
  "stats": {
-  "new_filtered": 1,
-  "signal_total": 0,
+  "new_filtered": 0,
+  "signal_total": 2,
   "retention_total": 3,
   "filter_breakdown": {
-   "市值过低(<1万)": 57,
-   "信号源:缺官网或推特 (无官网) (无推特)": 10,
-   "信号源:缺官网或推特 (无推特)": 7,
-   "bundler集中": 4,
-   "缺官网或推特 (无官网)": 4,
-   "缺官网或推特 (无推特)": 3,
-   "缺官网或推特 (无官网) (无推特)": 1
+   "市值过低(<1万)": 61,
+   "信号源:缺官网或推特 (无推特)": 10,
+   "信号源:缺官网或推特 (无官网) (无推特)": 9,
+   "bundler集中": 2,
+   "缺官网或推特 (无推特)": 1,
+   "缺官网或推特 (无官网)": 1
   }
  }
 }
