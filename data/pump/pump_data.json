@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-04 18:57 UTC",
+ "scanned_at": "2026-12-05 01:42 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -12,31 +12,31 @@
    "chain": "sol",
    "new_coins": [
     {
-     "name": "wagies.fun",
-     "symbol": "WAGIES",
-     "address": "BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
-     "price": 1.322903763902816e-05,
-     "mcap": "$13.2K",
-     "mcap_raw": 13229.04,
-     "vol24h": "$45.5K",
-     "vol24h_raw": 45526.22,
-     "liquidity": "$10.8K",
-     "swaps_24h": 1333,
-     "holders": 139,
+     "name": "Quantum Jesus",
+     "symbol": "QESUS",
+     "address": "bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump",
+     "price": 0.000109794,
+     "mcap": "$109.3K",
+     "mcap_raw": 109270,
+     "vol24h": "$56.0K",
+     "vol24h_raw": 55990.3,
+     "liquidity": "$25.5K",
+     "swaps_24h": 1767,
+     "holders": 1654,
      "smart_degen": 2,
      "renowned": 0,
-     "progress": 86.2,
-     "launchpad": "Pump.fun",
-     "logo": "https://gmgn.ai/external-res/772bf1a6a48a1e2ae6c414b8eb854329_v2.webp",
-     "age_min": 51,
+     "progress": 0,
+     "launchpad": "pump",
+     "logo": "https://gmgn.ai/external-res/2e82d2dd3b692c353e2b36e30e71a720_v2.webp",
+     "age_min": 8,
      "social": {
-      "twitter": "WagieDotFun",
-      "website": "https://www.wagies.fun/app",
-      "telegram": ""
+      "twitter": "https://x.com/QesusCoin",
+      "website": "https://quantumjesus.site",
+      "telegram": "https://t.me/QesusCoin"
      },
      "risk": [],
      "score12": {
-      "score": 3,
+      "score": 4,
       "auto_total": 6,
       "unknown": [
        "流动性锁定",
@@ -46,7 +46,7 @@
        "持有者24h增",
        "一句话故事"
       ],
-      "grade": "C",
+      "grade": "B",
       "detail": [
        {
         "k": "池子>$3万",
@@ -66,7 +66,7 @@
        },
        {
         "k": "钱包分布干净",
-        "v": 0
+        "v": 1
        },
        {
         "k": "量≥流动性一半",
@@ -99,7 +99,7 @@
       ]
      },
      "latest": true,
-     "last_seen": 1796410627
+     "last_seen": 1796434952
     }
    ],
    "signals": [],
@@ -108,6 +108,96 @@
     "signal_total": 0
    },
    "retention": [
+    {
+     "name": "Quantum Jesus",
+     "symbol": "QESUS",
+     "address": "bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump",
+     "price": 0.000109794,
+     "mcap": "$109.3K",
+     "mcap_raw": 109270,
+     "vol24h": "$56.0K",
+     "vol24h_raw": 55990.3,
+     "liquidity": "$25.5K",
+     "swaps_24h": 1767,
+     "holders": 1654,
+     "smart_degen": 2,
+     "renowned": 0,
+     "progress": 0,
+     "launchpad": "pump",
+     "logo": "https://gmgn.ai/external-res/2e82d2dd3b692c353e2b36e30e71a720_v2.webp",
+     "age_min": 8,
+     "social": {
+      "twitter": "https://x.com/QesusCoin",
+      "website": "https://quantumjesus.site",
+      "telegram": "https://t.me/QesusCoin"
+     },
+     "risk": [],
+     "score12": {
+      "score": 4,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "B",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 0
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 1
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 1
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1796434952
+    },
     {
      "name": "wagies.fun",
      "symbol": "WAGIES",
@@ -195,7 +285,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1796410627
     },
     {
@@ -334,11 +424,15 @@
  "stats": {
   "new_filtered": 1,
   "signal_total": 0,
-  "retention_total": 2,
+  "retention_total": 3,
   "filter_breakdown": {
-   "市值过低(<1万)": 55,
+   "市值过低(<1万)": 57,
+   "信号源:缺官网或推特 (无官网) (无推特)": 10,
+   "信号源:缺官网或推特 (无推特)": 7,
    "bundler集中": 4,
-   "缺官网或推特 (无官网)": 1
+   "缺官网或推特 (无官网)": 4,
+   "缺官网或推特 (无推特)": 3,
+   "缺官网或推特 (无官网) (无推特)": 1
   }
  }
 }
