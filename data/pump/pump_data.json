@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-06 08:16 UTC",
+ "scanned_at": "2026-12-06 17:25 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -12,31 +12,31 @@
    "chain": "sol",
    "new_coins": [
     {
-     "name": "wifmas",
-     "symbol": "wifmas",
-     "address": "3aSMwK6X1b4xXjnVn3C7BzxjZfw9a3PZgthdu1uLpump",
-     "price": 1.572196e-05,
-     "mcap": "$15.7K",
-     "mcap_raw": 15721.96,
-     "vol24h": "$26.9K",
-     "vol24h_raw": 26926.87,
-     "liquidity": "$10.9K",
-     "swaps_24h": 810,
-     "holders": 160,
-     "smart_degen": 3,
-     "renowned": 0,
-     "progress": 91.5,
-     "launchpad": "Pump.fun",
-     "logo": "https://gmgn.ai/external-res/9ab539b328cfea16ba0a3220c6fc247f_v2.webp",
-     "age_min": 12,
+     "name": "Blip",
+     "symbol": "Blip",
+     "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+     "price": 0.000666888,
+     "mcap": "$631.1K",
+     "mcap_raw": 631141,
+     "vol24h": "$24.2K",
+     "vol24h_raw": 24180,
+     "liquidity": "$69.5K",
+     "swaps_24h": 518,
+     "holders": 3982,
+     "smart_degen": 40,
+     "renowned": 2,
+     "progress": 0,
+     "launchpad": "pump",
+     "logo": "https://gmgn.ai/external-res/d84395d740c0c9d953d135172912d5dd_v2.webp",
+     "age_min": 298,
      "social": {
-      "twitter": "wifmasfun",
-      "website": "https://wifmas.fun/",
+      "twitter": "https://x.com/Blip_Cards",
+      "website": "https://blipcards.app",
       "telegram": ""
      },
      "risk": [],
      "score12": {
-      "score": 3,
+      "score": 4,
       "auto_total": 6,
       "unknown": [
        "流动性锁定",
@@ -46,7 +46,97 @@
        "持有者24h增",
        "一句话故事"
       ],
-      "grade": "C",
+      "grade": "B",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 1
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 0
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 0
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1796577904
+    },
+    {
+     "name": "Stark Markets",
+     "symbol": "STRKMARKET",
+     "address": "jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk",
+     "price": 1.1303686e-05,
+     "mcap": "$11.3K",
+     "mcap_raw": 11303.69,
+     "vol24h": "$66.0K",
+     "vol24h_raw": 65957.46,
+     "liquidity": "$6.5K",
+     "swaps_24h": 1907,
+     "holders": 143,
+     "smart_degen": 13,
+     "renowned": 1,
+     "progress": 56.4,
+     "launchpad": "meteora_virtual_curve",
+     "logo": "https://gmgn.ai/external-res/af29637bebbab94f1a945fe20ba32e20_v2.webp",
+     "age_min": 188,
+     "social": {
+      "twitter": "strkmrkts_sol",
+      "website": "https://starkmarkets.online/",
+      "telegram": ""
+     },
+     "risk": [],
+     "score12": {
+      "score": 4,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "B",
       "detail": [
        {
         "k": "池子>$3万",
@@ -66,7 +156,7 @@
        },
        {
         "k": "钱包分布干净",
-        "v": 0
+        "v": 1
        },
        {
         "k": "量≥流动性一半",
@@ -99,15 +189,382 @@
       ]
      },
      "latest": true,
-     "last_seen": 1796544999
+     "last_seen": 1796577904
     }
    ],
-   "signals": [],
+   "signals": [
+    {
+     "symbol": "UP",
+     "name": "UP",
+     "address": "E7NF5SXkLybXKQkKFJ97zUtcoE6eBvZYmwbudNL4pump",
+     "logo": "https://gmgn.ai/external-res/efdcc0e7343f6da158c92df876dd09ee_v2.webp",
+     "launchpad": "pump",
+     "src": "聪明钱",
+     "wallets": 0,
+     "buy_total_raw": 0.0,
+     "mc_raw": 1483.103744897237,
+     "trigger_mc": 20451.53028271187,
+     "ath": 72919.85,
+     "ts": 1796531538,
+     "age_min": 784,
+     "passed": false,
+     "social": {
+      "twitter": "useuplinedotfun",
+      "website": "https://useupline.fun/"
+     },
+     "liquidity": 7662.0032940447,
+     "vol": 0.0,
+     "triggers": [
+      "🐋聪明钱买入",
+      "💰市值<500万",
+      "🆕上线784分钟"
+     ],
+     "score": 4,
+     "mc": "$1.5K",
+     "buy_total": "$0",
+     "score12": {
+      "score": 2,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "C",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 0
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 0
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 1
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 0
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     }
+    },
+    {
+     "symbol": "UNKN",
+     "name": "UNKN",
+     "address": "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS",
+     "logo": "https://gmgn.ai/external-res/5ccc08102428583a3a9625cf2007eea9_v2.webp",
+     "launchpad": "meteora_virtual_curve",
+     "src": "聪明钱",
+     "wallets": 0,
+     "buy_total_raw": 0.0,
+     "mc_raw": 1052891.2363684503,
+     "trigger_mc": 3737619.878308394,
+     "ath": 5730066.6,
+     "ts": 1796503199,
+     "age_min": 1260,
+     "passed": false,
+     "social": {
+      "twitter": "wedtm",
+      "website": "https://25519.ai/"
+     },
+     "liquidity": 46503.53516273184,
+     "vol": 0.0,
+     "triggers": [
+      "🐋聪明钱买入",
+      "💰市值<500万",
+      "🆕上线1260分钟"
+     ],
+     "score": 4,
+     "mc": "$1.1M",
+     "buy_total": "$0",
+     "score12": {
+      "score": 3,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "C",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 1
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 0
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 0
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 1
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 0
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     }
+    }
+   ],
    "stats": {
-    "new_filtered": 1,
-    "signal_total": 0
+    "new_filtered": 2,
+    "signal_total": 2
    },
    "retention": [
+    {
+     "name": "Blip",
+     "symbol": "Blip",
+     "address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+     "price": 0.000666888,
+     "mcap": "$631.1K",
+     "mcap_raw": 631141,
+     "vol24h": "$24.2K",
+     "vol24h_raw": 24180,
+     "liquidity": "$69.5K",
+     "swaps_24h": 518,
+     "holders": 3982,
+     "smart_degen": 40,
+     "renowned": 2,
+     "progress": 0,
+     "launchpad": "pump",
+     "logo": "https://gmgn.ai/external-res/d84395d740c0c9d953d135172912d5dd_v2.webp",
+     "age_min": 298,
+     "social": {
+      "twitter": "https://x.com/Blip_Cards",
+      "website": "https://blipcards.app",
+      "telegram": ""
+     },
+     "risk": [],
+     "score12": {
+      "score": 4,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "B",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 1
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 0
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 0
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1796577904
+    },
+    {
+     "name": "Stark Markets",
+     "symbol": "STRKMARKET",
+     "address": "jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk",
+     "price": 1.1303686e-05,
+     "mcap": "$11.3K",
+     "mcap_raw": 11303.69,
+     "vol24h": "$66.0K",
+     "vol24h_raw": 65957.46,
+     "liquidity": "$6.5K",
+     "swaps_24h": 1907,
+     "holders": 143,
+     "smart_degen": 13,
+     "renowned": 1,
+     "progress": 56.4,
+     "launchpad": "meteora_virtual_curve",
+     "logo": "https://gmgn.ai/external-res/af29637bebbab94f1a945fe20ba32e20_v2.webp",
+     "age_min": 188,
+     "social": {
+      "twitter": "strkmrkts_sol",
+      "website": "https://starkmarkets.online/",
+      "telegram": ""
+     },
+     "risk": [],
+     "score12": {
+      "score": 4,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "B",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 0
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 1
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 1
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1796577904
+    },
     {
      "name": "wifmas",
      "symbol": "wifmas",
@@ -195,7 +652,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1796544999
     },
     {
@@ -694,11 +1151,19 @@
   }
  },
  "stats": {
-  "new_filtered": 1,
-  "signal_total": 0,
-  "retention_total": 6,
+  "new_filtered": 2,
+  "signal_total": 2,
+  "retention_total": 8,
   "filter_breakdown": {
-   "市值过低(<1万)": 59
+   "市值过低(<1万)": 59,
+   "信号源:缺官网或推特 (无官网) (无推特)": 17,
+   "信号源:缺官网或推特 (无推特)": 9,
+   "信号源:缺官网或推特 (无官网)": 3,
+   "缺官网或推特 (无官网) (无推特)": 2,
+   "bundler集中": 2,
+   "缺官网或推特 (无推特)": 1,
+   "缺官网或推特 (无官网)": 1,
+   "筹码集中>40%": 1
   }
  }
 }
