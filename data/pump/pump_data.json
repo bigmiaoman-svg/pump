@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-16 23:12 UTC",
+ "scanned_at": "2026-12-17 03:19 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -10,123 +10,39 @@
  "by_chain": {
   "sol": {
    "chain": "sol",
-   "new_coins": [
+   "new_coins": [],
+   "signals": [
     {
-     "name": "GPT Astra 6.3",
-     "symbol": "ASSTRA",
-     "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-     "price": 0.000335547,
-     "mcap": "$326.1K",
-     "mcap_raw": 326145,
-     "vol24h": "$35.5K",
-     "vol24h_raw": 35474.6,
-     "liquidity": "$60.5K",
-     "swaps_24h": 3481,
-     "holders": 5458,
-     "smart_degen": 2,
-     "renowned": 0,
-     "progress": 0,
+     "symbol": "XingXing",
+     "name": "XingXing Official",
+     "address": "Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump",
+     "logo": "https://gmgn.ai/external-res/73317ba00dad64d0c1ced42538b6c11e_v2.webp",
      "launchpad": "pump",
-     "logo": "https://gmgn.ai/external-res/dbfc6d07c88928d9324bb8d3d9d5629e_v2.webp",
-     "age_min": 206,
+     "src": "聪明钱",
+     "wallets": 0,
+     "buy_total_raw": 0.0,
+     "mc_raw": 1759.4308550605028,
+     "trigger_mc": 37328.287842555605,
+     "ath": 136249.32,
+     "ts": 1797462709,
+     "age_min": 266,
+     "passed": false,
      "social": {
-      "twitter": "https://x.com/AsstraMeme",
-      "website": "https://asstra.fun",
-      "telegram": ""
+      "twitter": "XingXingonPF",
+      "website": "https://www.instagram.com/fengchunxingxing"
      },
-     "risk": [],
+     "liquidity": 11990.12368229968,
+     "vol": 0.0,
+     "triggers": [
+      "🐋聪明钱买入",
+      "💰市值<500万",
+      "🆕上线266分钟"
+     ],
+     "score": 4,
+     "mc": "$1.8K",
+     "buy_total": "$0",
      "score12": {
-      "score": 6,
-      "auto_total": 6,
-      "unknown": [
-       "流动性锁定",
-       "开发者无弃币史",
-       "社交>1周",
-       "粉丝真实",
-       "持有者24h增",
-       "一句话故事"
-      ],
-      "grade": "A",
-      "detail": [
-       {
-        "k": "池子>$3万",
-        "v": 1
-       },
-       {
-        "k": "铸币权限关闭",
-        "v": 1
-       },
-       {
-        "k": "冻结权限关闭",
-        "v": 1
-       },
-       {
-        "k": "前10持有<20%",
-        "v": 1
-       },
-       {
-        "k": "钱包分布干净",
-        "v": 1
-       },
-       {
-        "k": "量≥流动性一半",
-        "v": 1
-       },
-       {
-        "k": "流动性锁定",
-        "v": null
-       },
-       {
-        "k": "开发者无弃币史",
-        "v": null
-       },
-       {
-        "k": "社交>1周",
-        "v": null
-       },
-       {
-        "k": "粉丝真实",
-        "v": null
-       },
-       {
-        "k": "持有者24h增",
-        "v": null
-       },
-       {
-        "k": "一句话故事",
-        "v": null
-       }
-      ]
-     },
-     "latest": true,
-     "last_seen": 1797462771
-    },
-    {
-     "name": "AGEN/V2",
-     "symbol": "AGEN/V2",
-     "address": "HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump",
-     "price": 1.3018571453590187e-05,
-     "mcap": "$12.1K",
-     "mcap_raw": 12117.9,
-     "vol24h": "$130.8K",
-     "vol24h_raw": 130784.91,
-     "liquidity": "$9.5K",
-     "swaps_24h": 4959,
-     "holders": 189,
-     "smart_degen": 1,
-     "renowned": 1,
-     "progress": 89.0,
-     "launchpad": "Pump.fun",
-     "logo": "https://gmgn.ai/external-res/754976cc38189005833da227a914a846_v2.webp",
-     "age_min": 419,
-     "social": {
-      "twitter": "agenv2runit",
-      "website": "https://agenv2.fun/",
-      "telegram": ""
-     },
-     "risk": [],
-     "score12": {
-      "score": 3,
+      "score": 2,
       "auto_total": 6,
       "unknown": [
        "流动性锁定",
@@ -144,23 +60,23 @@
        },
        {
         "k": "铸币权限关闭",
-        "v": 1
+        "v": 0
        },
        {
         "k": "冻结权限关闭",
-        "v": 1
+        "v": 0
        },
        {
         "k": "前10持有<20%",
-        "v": 0
+        "v": 1
        },
        {
         "k": "钱包分布干净",
-        "v": 0
+        "v": 1
        },
        {
         "k": "量≥流动性一半",
-        "v": 1
+        "v": 0
        },
        {
         "k": "流动性锁定",
@@ -187,102 +103,8 @@
         "v": null
        }
       ]
-     },
-     "latest": true,
-     "last_seen": 1797462771
+     }
     },
-    {
-     "name": "Freedom of speech",
-     "symbol": "FREEDOM",
-     "address": "4LBqU9KD2qui7VwnRJs8Z1nB4zTzmU76zGNswxv7ptU3",
-     "price": 0.00013405618,
-     "mcap": "$134.1K",
-     "mcap_raw": 134056.16,
-     "vol24h": "$67.5K",
-     "vol24h_raw": 67464.88,
-     "liquidity": "$77.5K",
-     "swaps_24h": 384,
-     "holders": 10,
-     "smart_degen": 1,
-     "renowned": 0,
-     "progress": 78.9,
-     "launchpad": "meteora_virtual_curve",
-     "logo": "https://gmgn.ai/external-res-eu/1efd17bcb7441e84df7c642e2a218cd8_v2.webp",
-     "age_min": 432,
-     "social": {
-      "twitter": "elonmusk",
-      "website": "https://hodlforge.net/",
-      "telegram": ""
-     },
-     "risk": [],
-     "score12": {
-      "score": 6,
-      "auto_total": 6,
-      "unknown": [
-       "流动性锁定",
-       "开发者无弃币史",
-       "社交>1周",
-       "粉丝真实",
-       "持有者24h增",
-       "一句话故事"
-      ],
-      "grade": "A",
-      "detail": [
-       {
-        "k": "池子>$3万",
-        "v": 1
-       },
-       {
-        "k": "铸币权限关闭",
-        "v": 1
-       },
-       {
-        "k": "冻结权限关闭",
-        "v": 1
-       },
-       {
-        "k": "前10持有<20%",
-        "v": 1
-       },
-       {
-        "k": "钱包分布干净",
-        "v": 1
-       },
-       {
-        "k": "量≥流动性一半",
-        "v": 1
-       },
-       {
-        "k": "流动性锁定",
-        "v": null
-       },
-       {
-        "k": "开发者无弃币史",
-        "v": null
-       },
-       {
-        "k": "社交>1周",
-        "v": null
-       },
-       {
-        "k": "粉丝真实",
-        "v": null
-       },
-       {
-        "k": "持有者24h增",
-        "v": null
-       },
-       {
-        "k": "一句话故事",
-        "v": null
-       }
-      ]
-     },
-     "latest": true,
-     "last_seen": 1797462771
-    }
-   ],
-   "signals": [
     {
      "symbol": "REVV",
      "name": "REVV",
@@ -292,11 +114,11 @@
      "src": "聪明钱",
      "wallets": 0,
      "buy_total_raw": 0.0,
-     "mc_raw": 70355.80797467938,
+     "mc_raw": 3715.887475404962,
      "trigger_mc": 34353.068,
      "ath": 133748.29,
      "ts": 1797459015,
-     "age_min": 64,
+     "age_min": 310,
      "passed": false,
      "social": {
       "twitter": "revvinvest",
@@ -307,10 +129,10 @@
      "triggers": [
       "🐋聪明钱买入",
       "💰市值<500万",
-      "🆕上线64分钟"
+      "🆕上线310分钟"
      ],
      "score": 4,
-     "mc": "$70.4K",
+     "mc": "$3.7K",
      "buy_total": "$0",
      "score12": {
       "score": 2,
@@ -385,11 +207,11 @@
      "src": "聪明钱",
      "wallets": 0,
      "buy_total_raw": 0.0,
-     "mc_raw": 1386.0249172429678,
+     "mc_raw": 1384.800594569646,
      "trigger_mc": 28431.863999999998,
      "ath": 33192.604,
      "ts": 1797453208,
-     "age_min": 206,
+     "age_min": 452,
      "passed": false,
      "social": {
       "twitter": "llamportxyz",
@@ -400,10 +222,103 @@
      "triggers": [
       "🐋聪明钱买入",
       "💰市值<500万",
-      "🆕上线206分钟"
+      "🆕上线452分钟"
      ],
      "score": 4,
      "mc": "$1.4K",
+     "buy_total": "$0",
+     "score12": {
+      "score": 2,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "C",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 0
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 0
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 1
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 1
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 0
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     }
+    },
+    {
+     "symbol": "ZOO",
+     "name": "ZOO",
+     "address": "CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump",
+     "logo": "https://gmgn.ai/external-res/e20c0509ee765234f15703a9b55e6b1e_v2.webp",
+     "launchpad": "pump",
+     "src": "聪明钱",
+     "wallets": 0,
+     "buy_total_raw": 0.0,
+     "mc_raw": 1767.5335993493673,
+     "trigger_mc": 31155.69459978621,
+     "ath": 86652.127,
+     "ts": 1797446002,
+     "age_min": 535,
+     "passed": false,
+     "social": {
+      "twitter": "zoodotfun",
+      "website": "https://zoo.fun/"
+     },
+     "liquidity": 10146.0368349456,
+     "vol": 0.0,
+     "triggers": [
+      "🐋聪明钱买入",
+      "💰市值<500万",
+      "🆕上线535分钟"
+     ],
+     "score": 4,
+     "mc": "$1.8K",
      "buy_total": "$0",
      "score12": {
       "score": 2,
@@ -478,11 +393,11 @@
      "src": "聪明钱",
      "wallets": 0,
      "buy_total_raw": 0.0,
-     "mc_raw": 329435.1302446387,
+     "mc_raw": 286389.51063152956,
      "trigger_mc": 393407.2408342175,
      "ath": 556821.4583446267,
      "ts": 1797448130,
-     "age_min": 1345,
+     "age_min": 1591,
      "passed": false,
      "social": {
       "twitter": "try_quotai",
@@ -492,197 +407,10 @@
      "vol": 0.0,
      "triggers": [
       "🐋聪明钱买入",
-      "💰市值<500万",
-      "🆕上线1345分钟"
-     ],
-     "score": 4,
-     "mc": "$329.4K",
-     "buy_total": "$0",
-     "score12": {
-      "score": 3,
-      "auto_total": 6,
-      "unknown": [
-       "流动性锁定",
-       "开发者无弃币史",
-       "社交>1周",
-       "粉丝真实",
-       "持有者24h增",
-       "一句话故事"
-      ],
-      "grade": "C",
-      "detail": [
-       {
-        "k": "池子>$3万",
-        "v": 1
-       },
-       {
-        "k": "铸币权限关闭",
-        "v": 0
-       },
-       {
-        "k": "冻结权限关闭",
-        "v": 0
-       },
-       {
-        "k": "前10持有<20%",
-        "v": 1
-       },
-       {
-        "k": "钱包分布干净",
-        "v": 1
-       },
-       {
-        "k": "量≥流动性一半",
-        "v": 0
-       },
-       {
-        "k": "流动性锁定",
-        "v": null
-       },
-       {
-        "k": "开发者无弃币史",
-        "v": null
-       },
-       {
-        "k": "社交>1周",
-        "v": null
-       },
-       {
-        "k": "粉丝真实",
-        "v": null
-       },
-       {
-        "k": "持有者24h增",
-        "v": null
-       },
-       {
-        "k": "一句话故事",
-        "v": null
-       }
-      ]
-     }
-    },
-    {
-     "symbol": "ZOO",
-     "name": "ZOO",
-     "address": "CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump",
-     "logo": "https://gmgn.ai/external-res/e20c0509ee765234f15703a9b55e6b1e_v2.webp",
-     "launchpad": "pump",
-     "src": "聪明钱",
-     "wallets": 0,
-     "buy_total_raw": 0.0,
-     "mc_raw": 2058.953445350996,
-     "trigger_mc": 31155.69459978621,
-     "ath": 86652.127,
-     "ts": 1797446002,
-     "age_min": 289,
-     "passed": false,
-     "social": {
-      "twitter": "zoodotfun",
-      "website": "https://zoo.fun/"
-     },
-     "liquidity": 10146.0368349456,
-     "vol": 0.0,
-     "triggers": [
-      "🐋聪明钱买入",
-      "💰市值<500万",
-      "🆕上线289分钟"
-     ],
-     "score": 4,
-     "mc": "$2.1K",
-     "buy_total": "$0",
-     "score12": {
-      "score": 2,
-      "auto_total": 6,
-      "unknown": [
-       "流动性锁定",
-       "开发者无弃币史",
-       "社交>1周",
-       "粉丝真实",
-       "持有者24h增",
-       "一句话故事"
-      ],
-      "grade": "C",
-      "detail": [
-       {
-        "k": "池子>$3万",
-        "v": 0
-       },
-       {
-        "k": "铸币权限关闭",
-        "v": 0
-       },
-       {
-        "k": "冻结权限关闭",
-        "v": 0
-       },
-       {
-        "k": "前10持有<20%",
-        "v": 1
-       },
-       {
-        "k": "钱包分布干净",
-        "v": 1
-       },
-       {
-        "k": "量≥流动性一半",
-        "v": 0
-       },
-       {
-        "k": "流动性锁定",
-        "v": null
-       },
-       {
-        "k": "开发者无弃币史",
-        "v": null
-       },
-       {
-        "k": "社交>1周",
-        "v": null
-       },
-       {
-        "k": "粉丝真实",
-        "v": null
-       },
-       {
-        "k": "持有者24h增",
-        "v": null
-       },
-       {
-        "k": "一句话故事",
-        "v": null
-       }
-      ]
-     }
-    },
-    {
-     "symbol": "Achi",
-     "name": "Achi",
-     "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-     "logo": "https://gmgn.ai/external-res/ee564f2d01db1a75c81725badfc4a010_v2.webp",
-     "launchpad": "pump",
-     "src": "KOL",
-     "wallets": 0,
-     "buy_total_raw": 0.0,
-     "mc_raw": 177667.7592172423,
-     "trigger_mc": 583195.1321199462,
-     "ath": 1036335.293671832,
-     "ts": 1797408366,
-     "age_min": 1184,
-     "passed": false,
-     "social": {
-      "twitter": "achionpf",
-      "website": "https://achidotfun.xyz/"
-     },
-     "liquidity": 53782.53676712112,
-     "vol": 0.0,
-     "triggers": [
-      "🔥KOL买入",
-      "💰市值<500万",
-      "🆕上线1184分钟"
+      "💰市值<500万"
      ],
      "score": 3,
-     "mc": "$177.7K",
+     "mc": "$286.4K",
      "buy_total": "$0",
      "score12": {
       "score": 3,
@@ -750,7 +478,7 @@
     }
    ],
    "stats": {
-    "new_filtered": 3,
+    "new_filtered": 0,
     "signal_total": 5
    },
    "retention": [
@@ -841,7 +569,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1797462771
     },
     {
@@ -931,7 +659,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1797462771
     },
     {
@@ -1021,7 +749,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1797462771
     },
     {
@@ -1338,17 +1066,19 @@
   }
  },
  "stats": {
-  "new_filtered": 3,
+  "new_filtered": 0,
   "signal_total": 5,
   "retention_total": 6,
   "filter_breakdown": {
-   "市值过低(<1万)": 58,
-   "信号源:缺官网或推特 (无推特)": 21,
-   "信号源:缺官网或推特 (无官网) (无推特)": 20,
-   "缺官网或推特 (无官网) (无推特)": 5,
+   "市值过低(<1万)": 60,
+   "信号源:缺官网或推特 (无官网) (无推特)": 21,
+   "信号源:缺官网或推特 (无推特)": 19,
    "bundler集中": 4,
-   "缺官网或推特 (无推特)": 1,
-   "信号源:bundler集中": 1,
+   "缺官网或推特 (无官网) (无推特)": 2,
+   "市值过高(>1000万)": 1,
+   "缺官网或推特 (无官网)": 1,
+   "信号源:市值超区间($4K)": 1,
+   "信号源:市值超区间($7K)": 1,
    "信号源:市值超区间($2K)": 1,
    "信号源:市值超区间($6K)": 1,
    "信号源:市值超区间($3K)": 1
