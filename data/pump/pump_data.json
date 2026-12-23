@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-23 15:06 UTC",
+ "scanned_at": "2026-12-23 20:44 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -12,31 +12,31 @@
    "chain": "sol",
    "new_coins": [
     {
-     "name": "Greatest Of All Tokens",
-     "symbol": "GOAT",
-     "address": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
-     "price": 1.0355971414452973e-05,
-     "mcap": "$10.4K",
-     "mcap_raw": 10355.97,
-     "vol24h": "$60.9K",
-     "vol24h_raw": 60879.59,
-     "liquidity": "$8.8K",
-     "swaps_24h": 2144,
-     "holders": 114,
-     "smart_degen": 1,
-     "renowned": 0,
-     "progress": 81.1,
-     "launchpad": "Pump.fun",
-     "logo": "https://gmgn.ai/external-res/18de9e9b9d95eebcd3178a14575e0142_v2.webp",
-     "age_min": 230,
+     "name": "Playmint",
+     "symbol": "PLAY",
+     "address": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+     "price": 0.000503499,
+     "mcap": "$503.5K",
+     "mcap_raw": 503499,
+     "vol24h": "$44.0K",
+     "vol24h_raw": 44034.2,
+     "liquidity": "$64.0K",
+     "swaps_24h": 701,
+     "holders": 1528,
+     "smart_degen": 2,
+     "renowned": 5,
+     "progress": 0,
+     "launchpad": "meteora_virtual_curve",
+     "logo": "https://gmgn.ai/external-res/31432bd787e7bac154c6b0bea351a72b_v2.webp",
+     "age_min": 536,
      "social": {
-      "twitter": "GOAT_OnPump",
-      "website": "https://goatonsol2027.com/",
+      "twitter": "https://x.com/PlayMintXYZ",
+      "website": "https://playmint.xyz/",
       "telegram": ""
      },
      "risk": [],
      "score12": {
-      "score": 3,
+      "score": 4,
       "auto_total": 6,
       "unknown": [
        "流动性锁定",
@@ -46,11 +46,11 @@
        "持有者24h增",
        "一句话故事"
       ],
-      "grade": "C",
+      "grade": "B",
       "detail": [
        {
         "k": "池子>$3万",
-        "v": 0
+        "v": 1
        },
        {
         "k": "铸币权限关闭",
@@ -99,7 +99,7 @@
       ]
      },
      "latest": true,
-     "last_seen": 1798038396
+     "last_seen": 1798058668
     }
    ],
    "signals": [],
@@ -108,6 +108,96 @@
     "signal_total": 0
    },
    "retention": [
+    {
+     "name": "Playmint",
+     "symbol": "PLAY",
+     "address": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+     "price": 0.000503499,
+     "mcap": "$503.5K",
+     "mcap_raw": 503499,
+     "vol24h": "$44.0K",
+     "vol24h_raw": 44034.2,
+     "liquidity": "$64.0K",
+     "swaps_24h": 701,
+     "holders": 1528,
+     "smart_degen": 2,
+     "renowned": 5,
+     "progress": 0,
+     "launchpad": "meteora_virtual_curve",
+     "logo": "https://gmgn.ai/external-res/31432bd787e7bac154c6b0bea351a72b_v2.webp",
+     "age_min": 536,
+     "social": {
+      "twitter": "https://x.com/PlayMintXYZ",
+      "website": "https://playmint.xyz/",
+      "telegram": ""
+     },
+     "risk": [],
+     "score12": {
+      "score": 4,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "B",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 1
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 0
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 0
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 1
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1798058668
+    },
     {
      "name": "Greatest Of All Tokens",
      "symbol": "GOAT",
@@ -195,7 +285,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1798038396
     },
     {
@@ -424,10 +514,14 @@
  "stats": {
   "new_filtered": 1,
   "signal_total": 0,
-  "retention_total": 3,
+  "retention_total": 4,
   "filter_breakdown": {
-   "市值过低(<1万)": 58,
-   "缺官网或推特 (无官网)": 1
+   "市值过低(<1万)": 61,
+   "bundler集中": 2,
+   "rug风险0.60": 1,
+   "缺官网或推特 (无官网) (无推特)": 1,
+   "缺官网或推特 (无官网)": 1,
+   "缺官网或推特 (无推特)": 1
   }
  }
 }
