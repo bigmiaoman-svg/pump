@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-30 10:31 UTC",
+ "scanned_at": "2026-12-30 18:06 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -106,96 +106,6 @@
      },
      "latest": false,
      "last_seen": 1798599414
-    },
-    {
-     "name": "Live Until 2027",
-     "symbol": "2027",
-     "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-     "price": 0.00310854,
-     "mcap": "$3.0M",
-     "mcap_raw": 2987720,
-     "vol24h": "$68.6K",
-     "vol24h_raw": 68596.6,
-     "liquidity": "$144.9K",
-     "swaps_24h": 1255,
-     "holders": 11568,
-     "smart_degen": 11,
-     "renowned": 4,
-     "progress": 0,
-     "launchpad": "pump",
-     "logo": "https://gmgn.ai/external-res/b8a9e953f578a133fdb461784ea340c9_v2.webp",
-     "age_min": 2211,
-     "social": {
-      "twitter": "https://x.com/2027coinn",
-      "website": "https://2027fun.lol/",
-      "telegram": "https://t.me/LIVE2027PF"
-     },
-     "risk": [],
-     "score12": {
-      "score": 4,
-      "auto_total": 6,
-      "unknown": [
-       "流动性锁定",
-       "开发者无弃币史",
-       "社交>1周",
-       "粉丝真实",
-       "持有者24h增",
-       "一句话故事"
-      ],
-      "grade": "B",
-      "detail": [
-       {
-        "k": "池子>$3万",
-        "v": 1
-       },
-       {
-        "k": "铸币权限关闭",
-        "v": 1
-       },
-       {
-        "k": "冻结权限关闭",
-        "v": 1
-       },
-       {
-        "k": "前10持有<20%",
-        "v": 1
-       },
-       {
-        "k": "钱包分布干净",
-        "v": 0
-       },
-       {
-        "k": "量≥流动性一半",
-        "v": 0
-       },
-       {
-        "k": "流动性锁定",
-        "v": null
-       },
-       {
-        "k": "开发者无弃币史",
-        "v": null
-       },
-       {
-        "k": "社交>1周",
-        "v": null
-       },
-       {
-        "k": "粉丝真实",
-        "v": null
-       },
-       {
-        "k": "持有者24h增",
-        "v": null
-       },
-       {
-        "k": "一句话故事",
-        "v": null
-       }
-      ]
-     },
-     "latest": false,
-     "last_seen": 1798562091
     }
    ]
   },
@@ -243,9 +153,11 @@
  "stats": {
   "new_filtered": 0,
   "signal_total": 0,
-  "retention_total": 2,
+  "retention_total": 1,
   "filter_breakdown": {
-   "市值过低(<1万)": 60
+   "市值过低(<1万)": 58,
+   "bundler集中": 2,
+   "缺官网或推特 (无官网)": 1
   }
  }
 }
