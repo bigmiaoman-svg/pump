@@ -1,5 +1,5 @@
 {
- "scanned_at": "2027-01-01 01:19 UTC",
+ "scanned_at": "2027-01-01 08:51 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -12,26 +12,26 @@
    "chain": "sol",
    "new_coins": [
     {
-     "name": "Atoms Screener",
-     "symbol": "ATOMS",
-     "address": "Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump",
-     "price": 1.2975815e-05,
-     "mcap": "$11.0K",
-     "mcap_raw": 10980.53,
-     "vol24h": "$97.8K",
-     "vol24h_raw": 97756.82,
-     "liquidity": "$10.0K",
-     "swaps_24h": 4050,
-     "holders": 168,
+     "name": "Spontaneous Replicating Fart",
+     "symbol": "SRF",
+     "address": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
+     "price": 1.0237985e-05,
+     "mcap": "$10.2K",
+     "mcap_raw": 10236.23,
+     "vol24h": "$125.5K",
+     "vol24h_raw": 125539.84,
+     "liquidity": "$8.9K",
+     "swaps_24h": 5786,
+     "holders": 3486,
      "smart_degen": 1,
-     "renowned": 0,
-     "progress": 86.7,
+     "renowned": 1,
+     "progress": 80.4,
      "launchpad": "Pump.fun",
-     "logo": "https://gmgn.ai/external-res/6f03331843dac16b1f2f84add207f500_v2.webp",
-     "age_min": 499,
+     "logo": "https://gmgn.ai/external-res/add27166b4bb211f67411ea1a6f51545_v2.webp",
+     "age_min": 553,
      "social": {
-      "twitter": "atomscoin",
-      "website": "https://atomscreener.fun",
+      "twitter": "SRFonSIR",
+      "website": "https://sir.computer/#/pad/CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
       "telegram": ""
      },
      "risk": [],
@@ -99,7 +99,7 @@
       ]
      },
      "latest": true,
-     "last_seen": 1798766364
+     "last_seen": 1798793496
     }
    ],
    "signals": [],
@@ -108,6 +108,96 @@
     "signal_total": 0
    },
    "retention": [
+    {
+     "name": "Spontaneous Replicating Fart",
+     "symbol": "SRF",
+     "address": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
+     "price": 1.0237985e-05,
+     "mcap": "$10.2K",
+     "mcap_raw": 10236.23,
+     "vol24h": "$125.5K",
+     "vol24h_raw": 125539.84,
+     "liquidity": "$8.9K",
+     "swaps_24h": 5786,
+     "holders": 3486,
+     "smart_degen": 1,
+     "renowned": 1,
+     "progress": 80.4,
+     "launchpad": "Pump.fun",
+     "logo": "https://gmgn.ai/external-res/add27166b4bb211f67411ea1a6f51545_v2.webp",
+     "age_min": 553,
+     "social": {
+      "twitter": "SRFonSIR",
+      "website": "https://sir.computer/#/pad/CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
+      "telegram": ""
+     },
+     "risk": [],
+     "score12": {
+      "score": 3,
+      "auto_total": 6,
+      "unknown": [
+       "流动性锁定",
+       "开发者无弃币史",
+       "社交>1周",
+       "粉丝真实",
+       "持有者24h增",
+       "一句话故事"
+      ],
+      "grade": "C",
+      "detail": [
+       {
+        "k": "池子>$3万",
+        "v": 0
+       },
+       {
+        "k": "铸币权限关闭",
+        "v": 1
+       },
+       {
+        "k": "冻结权限关闭",
+        "v": 1
+       },
+       {
+        "k": "前10持有<20%",
+        "v": 0
+       },
+       {
+        "k": "钱包分布干净",
+        "v": 0
+       },
+       {
+        "k": "量≥流动性一半",
+        "v": 1
+       },
+       {
+        "k": "流动性锁定",
+        "v": null
+       },
+       {
+        "k": "开发者无弃币史",
+        "v": null
+       },
+       {
+        "k": "社交>1周",
+        "v": null
+       },
+       {
+        "k": "粉丝真实",
+        "v": null
+       },
+       {
+        "k": "持有者24h增",
+        "v": null
+       },
+       {
+        "k": "一句话故事",
+        "v": null
+       }
+      ]
+     },
+     "latest": true,
+     "last_seen": 1798793496
+    },
     {
      "name": "Atoms Screener",
      "symbol": "ATOMS",
@@ -195,7 +285,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1798766364
     },
     {
@@ -424,7 +514,7 @@
  "stats": {
   "new_filtered": 1,
   "signal_total": 0,
-  "retention_total": 3,
+  "retention_total": 4,
   "filter_breakdown": {
    "市值过低(<1万)": 59
   }
