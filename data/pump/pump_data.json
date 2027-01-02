@@ -1,5 +1,5 @@
 {
- "scanned_at": "2027-01-02 10:44 UTC",
+ "scanned_at": "2027-01-02 17:09 UTC",
  "chains": [
   "sol",
   "bsc",
@@ -10,101 +10,10 @@
  "by_chain": {
   "sol": {
    "chain": "sol",
-   "new_coins": [
-    {
-     "name": "Folester",
-     "symbol": "ANUL",
-     "address": "2HJ27LvnyZipzcxTQCG8zczBfebj4S4UJEBr6sx2bond",
-     "price": 2.2009031e-05,
-     "mcap": "$21.9K",
-     "mcap_raw": 21916.54,
-     "vol24h": "$75.6K",
-     "vol24h_raw": 75593.86,
-     "liquidity": "$3.2K",
-     "swaps_24h": 1112,
-     "holders": 27,
-     "smart_degen": 4,
-     "renowned": 0,
-     "progress": 4.2,
-     "launchpad": "meteora_virtual_curve",
-     "logo": "https://gmgn.ai/external-res-asia/76821a17650415e6b200002cdd3b87bc_v2.webp",
-     "age_min": 1349,
-     "social": {
-      "twitter": "FolesterX",
-      "website": "https://folester.xyz/",
-      "telegram": ""
-     },
-     "risk": [],
-     "score12": {
-      "score": 5,
-      "auto_total": 6,
-      "unknown": [
-       "流动性锁定",
-       "开发者无弃币史",
-       "社交>1周",
-       "粉丝真实",
-       "持有者24h增",
-       "一句话故事"
-      ],
-      "grade": "B",
-      "detail": [
-       {
-        "k": "池子>$3万",
-        "v": 0
-       },
-       {
-        "k": "铸币权限关闭",
-        "v": 1
-       },
-       {
-        "k": "冻结权限关闭",
-        "v": 1
-       },
-       {
-        "k": "前10持有<20%",
-        "v": 1
-       },
-       {
-        "k": "钱包分布干净",
-        "v": 1
-       },
-       {
-        "k": "量≥流动性一半",
-        "v": 1
-       },
-       {
-        "k": "流动性锁定",
-        "v": null
-       },
-       {
-        "k": "开发者无弃币史",
-        "v": null
-       },
-       {
-        "k": "社交>1周",
-        "v": null
-       },
-       {
-        "k": "粉丝真实",
-        "v": null
-       },
-       {
-        "k": "持有者24h增",
-        "v": null
-       },
-       {
-        "k": "一句话故事",
-        "v": null
-       }
-      ]
-     },
-     "latest": true,
-     "last_seen": 1798886661
-    }
-   ],
+   "new_coins": [],
    "signals": [],
    "stats": {
-    "new_filtered": 1,
+    "new_filtered": 0,
     "signal_total": 0
    },
    "retention": [
@@ -195,7 +104,7 @@
        }
       ]
      },
-     "latest": true,
+     "latest": false,
      "last_seen": 1798886661
     },
     {
@@ -602,11 +511,11 @@
   }
  },
  "stats": {
-  "new_filtered": 1,
+  "new_filtered": 0,
   "signal_total": 0,
   "retention_total": 5,
   "filter_breakdown": {
-   "市值过低(<1万)": 43
+   "市值过低(<1万)": 9
   }
  }
 }
